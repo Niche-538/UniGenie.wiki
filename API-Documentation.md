@@ -6,24 +6,20 @@
 
 
 ### Event
-- `POST` /event
+- `POST` /addUniversity
     - Body
         ```javascript
         {
-            "date": "2022-03-03",
-            "event_id": "622185e36c753b4321123c9a",
-            "event_name": "Evenus",
-            "location": "hshja",
-            "organizer": "hasmne",
-        }
+           "name": "University of Florida",
+           "website": "www.ufl.edu",
+           "address": "4000 SW 37th Blvd",
+           "city": "Gainesville",
+           "state": "FL",
+           "zip": "32608",
+           "country": "USA"
+         }
         ```
-    - Response
-    ```javascript
-        {
-            "InsertedID": "61fdccf4a3d1ffd7dabe1d33"
-        }
-    ```
-- `Get` /event
+- `Get` /getUniversities
     - Header
         ```javascript
         {
@@ -32,18 +28,17 @@
         ```
     - Response
     ```javascript
-        {
-            "total_count": 1,
-            "user_items": [
-            {
-                "_id": "620456d3c1a2300e50c27443",
-                "created_at": "2022-02-09T19:05:39-05:00",
-                "date": "02.23.1998",
-                "event_name": "gatornights",
-                "location": "reitz union",
-                "organizer": "navigators",
-                "time": "10:10pm",
-                "updated_at": "2022-02-09T19:05:39-05:00"
-            },]
-        }
+        [
+           {
+             "ID": 0,
+             "CreatedAt": "2022-03-04T01:47:06Z",
+             "UpdatedAt": "2022-03-04T01:47:06Z",
+             "DeletedAt": null,
+             "user_id": 0,
+             "first_name": "Patrick",
+             "Last Name": "Campbell",
+             "username": "pcambell@ufl.edu",
+             "password": "password123"
+           }
+        ]
     ```

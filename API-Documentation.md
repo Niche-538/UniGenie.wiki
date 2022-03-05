@@ -5,7 +5,7 @@
     - Admin can use this api to add new universities into database.
 
 
-### Event
+### University Api's
 - `POST` /addUniversity
     - Body
         ```javascript
@@ -20,6 +20,35 @@
          }
         ```
 - `Get` /getUniversities
+   
+    - Response
+    ```javascript
+        [
+           {
+             "ID": 0,
+             "CreatedAt": "2022-03-04T01:47:06Z",
+             "UpdatedAt": "2022-03-04T01:47:06Z",
+             "DeletedAt": null,
+             "user_id": 0,
+             "first_name": "Patrick",
+             "Last Name": "Campbell",
+             "username": "pcambell@ufl.edu",
+             "password": "password123"
+           }
+        ]
+    ```
+### User Api's
+- `POST` /signup
+    - Body
+        ```javascript
+        {
+           "first_name": "Anuhrag",
+           "last_name": "Pathrefrefril",
+           "email": "ap@uhf.edu",
+           "password": "phassword"
+        }
+        ```
+- `Get` /getUsers
    
     - Response
     ```javascript

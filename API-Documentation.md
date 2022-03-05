@@ -20,12 +20,7 @@
          }
         ```
 - `Get` /getUniversities
-    - Header
-        ```javascript
-        {
-            "token":"valid_token",
-        }
-        ```
+   
     - Response
     ```javascript
         [

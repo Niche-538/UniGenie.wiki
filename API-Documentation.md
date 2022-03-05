@@ -28,11 +28,11 @@
           "UpdatedAt": "2022-03-04T21:31:10.633944-05:00",
           "DeletedAt": null,
           "university_id": 2,
-          "name": "University of Texas at Dallas",
-          "website": "www.td.edu",
+          "name": "University of Florida",
+          "website": "www.ufl.edu",
           "address": "4000 SW 37th Blvd",
-          "city": "Dallas",
-          "state": "TX",
+          "city": "Gainesvile",
+          "state": "FL",
           "zip": 32608,
           "country": "USA"
         }

@@ -1,12 +1,12 @@
-# Unigenie API's
+# UniGenie APIs
 
 ## API List
 - Add University
-    - Admin can use this api to add new universities into database.
+    - Admin can use this API to add new universities into the database.
 - Add User
-    - Admin can use this api to add new user into database.
+    - Admin can use this API to add a new user into the database.
 
-### University Api's
+### University APIs
 - `POST` /addUniversity
     - Body
         ```javascript
@@ -59,7 +59,7 @@
            }
         ]
     ```
-### User Api's
+### User APIs
 - `POST` /signup
     - Body
         ```javascript
@@ -89,7 +89,7 @@
         ]
     ```
 
-## Api Postman Collection: 
+## API Postman Collection: 
   ```javascript
 {
 	"info": {
@@ -200,3 +200,84 @@
 		}
 	]
 }
+
+### Student Details APIs
+- `POST` /addStudentDetails
+    - Body
+        ```javascript
+           {
+                "first_name": "Test",
+                "last_name": "User",
+                "email": "tu@ufl.edu",
+                "address_line_1": "Alachua",
+                "address_line_2": "County",
+                "city": "Gainesville",
+                "state": "Florida",
+                "zip_code": 32608,
+                "country": "USA",
+                "institute_name": "UF",
+                "institute_city": "Gainesville",
+                "institute_state": "Florida",
+                "degree": "MS",
+                "major": "CS",
+                "cgpa": 4.0,
+                "cgpa_scale": 4.0,
+                "gre": 335,
+                "gre_verbal": 165,
+                "gre_quant": 170,
+                "gre_awm": 5.5,
+                "toefl": 120,
+                "toefl_read": 30,
+                "toefl_listen": 30,
+                "toefl_speak": 30,
+                "toefl_write": 30,
+                "ielts": 9,
+                "ielts_read": 9,
+                "ielts_listen": 9,
+                "ielts_speak": 9,
+                "ielts_write": 9
+           }
+        ```
+ - Response
+    ```javascript
+       {
+         "data": {
+                   "ID": 0,
+                   "CreatedAt": "2022-03-04T23:10:26.8896623-05:00",
+                   "UpdatedAt": "2022-03-04T23:10:26.8896623-05:00",
+                   "DeletedAt": null,
+                   "personal_details_id": 4,
+                   "first_name": "Test",
+                   "last_name": "User",
+                   "email": "tu@ufl.edu",
+                   "address_line_1": "Alachua",
+                   "address_line_2": "County",
+                   "city": "Gainesville",
+                   "state": "Florida",
+                   "zip_code": 32608,
+                   "country": "USA",
+                   "institute_name": "UF",
+                   "institute_city": "Gainesville",
+                   "institute_state": "Florida",
+                   "degree": "MS",
+                   "major": "CS",
+                   "cgpa": 4,
+                   "cgpa_scale": 4,
+                   "gre": 335,
+                   "gre_verbal": 165,
+                   "gre_quant": 170,
+                   "gre_awm": 5.5,
+                   "toefl": 120,
+                   "toefl_read": 30,
+                   "toefl_listen": 30,
+                   "toefl_speak": 30,
+                   "toefl_write": 30,
+                   "ielts": 9,
+                   "ielts_read": 9,
+                   "ielts_listen": 9,
+                   "ielts_speak": 9,
+                   "ielts_write": 9
+          }
+}
+    ```
+

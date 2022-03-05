@@ -42,10 +42,10 @@
     - Body
         ```javascript
         {
-           "first_name": "Anuhrag",
-           "last_name": "Pathrefrefril",
-           "email": "ap@uhf.edu",
-           "password": "phassword"
+           "first_name": "Patrick",
+           "last_name": "Campbell",
+           "email": "pcambell@ufl.edu",
+           "password": "password123"
         }
         ```
 - `Get` /getUsers

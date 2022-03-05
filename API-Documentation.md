@@ -3,7 +3,8 @@
 ## API List
 - Add University
     - Admin can use this api to add new universities into database.
-
+- Add User
+    - Admin can use this api to add new user into database.
 
 ### University Api's
 - `POST` /addUniversity

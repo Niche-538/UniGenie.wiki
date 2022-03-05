@@ -1,6 +1,6 @@
 # Unigenie API's
 
-## User Scenarios (covered)
+## API List
 - Add University
     - Admin can use this api to add new universities into database.
 

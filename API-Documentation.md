@@ -2,9 +2,9 @@
 
 ## API List
 - Add University
-    - Admin can use this API to add new universities into the database.
+    - Admin can use this API to add new universities to the database.
 - Add User
-    - Admin can use this API to add a new user into the database.
+    - Admin can use this API to add a new user to the database.
 
 ### University APIs
 - `POST` /addUniversity
@@ -88,6 +88,15 @@
            }
         ]
     ```
+
+- `POST` /login      -> JWT token generation
+    - Body
+        ```javascript
+        {
+           "email": "pcambell@ufl.edu",
+           "password": "password123"
+        }
+        ``` 
 
 ### Student Details APIs
 - `POST` /addStudentDetails

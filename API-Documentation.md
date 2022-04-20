@@ -25,30 +25,27 @@
 
 ### - `POST` /signup
 
- - Body
-        ```javascript
-        {
-           "first_name": "Patrick",
-           "last_name": "Campbell",
-           "email": "pcambell@ufl.edu",
-           "password": "password123"
-        }
-        ```
+     - Request Body
+             { 
+               "first_name": "Patrick",
+               "last_name": "Campbell",
+               "email": "pcambell@ufl.edu",
+               "password": "password123"
+             }
 
 ### - `POST` /login
 
-    - Body
-        ```javascript
+    - Request Body
         {
            "email": "pcambell@ufl.edu",
            "password": "password123"
         }
-        ``` 
+       
 
 ### - `GET` /getUsers
 
  - Response
-    ```javascript
+    
         [
            {
              "ID": 0,
@@ -62,7 +59,7 @@
              "password": "password123"
            }
         ]
-    ```
+    
 
 ### - `GET` /getStudentDetails
 
@@ -70,8 +67,8 @@
 
 ### - `POST` /addStudentDetails
 
-- Body
-        ```javascript
+     - Request Body
+
            {
                 "first_name": "Test",
                 "last_name": "User",
@@ -104,9 +101,10 @@
                 "ielts_speak": 9,
                 "ielts_write": 9
             }
-        ```
+        
+
  - Response
-    ```javascript
+    
        {
          "data": {
                    "ID": 0,
@@ -146,7 +144,7 @@
                    "ielts_write": 9
           }
         }
-    ```
+    
 
 ### - `GET` /getUserPreferences
 
@@ -180,7 +178,7 @@
 ### - `POST` /addUniversity
 
     - Body
-        ```javascript
+        
         {
            "name": "University of Florida",
            "website": "www.ufl.edu",
@@ -190,9 +188,9 @@
            "zip": 32608,
            "country": "USA"
          }
-        ```
+        
  - Response
-    ```javascript
+    
        {
           "data": {
           "ID": 0,
@@ -209,12 +207,12 @@
           "country": "USA"
         }
       }
-    ```
+    
 
 ### - `Get` /getUniversities
 
     - Response
-    ```javascript
+    
         [
            {
              "ID": 0,
@@ -228,7 +226,7 @@
              "password": "password123"
            }
         ]
-    ```
+    
 
 
 

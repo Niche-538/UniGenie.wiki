@@ -1,13 +1,29 @@
 # UniGenie APIs
 
-## API List
-- Add University
-    - Admin can use this API to add new universities to the database.
-- Add User
-    - Admin can use this API to add a new user to the database.
+## User Api's
+- **/signup** - To sign up new user
+- **/login** - For existing user log in
+- **/getUsers** - To get all the registered users in the database
+- **/getStudentDetails** - To getstudent details of a users
+- **/addStudentDetails** - To add student details field for the user
+- **/getUserPreferences** - To get user's country and education preferences
+- **/addUserPreference** - To set up country and user preferences
+- **/blogs** - To get blogs added by the users
+- **/addblogs** - To add new blog for the user
+- **/getTasks** - To get user's specific task
+- **/addTasks** - To add task in the dashboard
+- **/getUserUniversityApplications** - Get User University Applications logs 
 
-### University APIs
-- `POST` /addUniversity
+## University Api's
+- **/addUniversity** - (Deprecated) Add new university to the database.
+- **/getUniversities** - Get all univesities from the database.
+- **/getCSUniversityByCountry/{country}** - Get Computer Science universities by country as a parameter.
+- **/getMechUniversityByCountry/{country}** - Get Mechanical universities by country as a parameter.
+- **/getMbaUniversityByCountry/{country}** - Get Mba universities by country as a parameter.
+	
+
+### - `POST` /addUniversity
+
     - Body
         ```javascript
         {
@@ -40,8 +56,8 @@
       }
     ```
 
+### - `Get` /getUniversities
 
-- `Get` /getUniversities
    
     - Response
     ```javascript
@@ -59,8 +75,8 @@
            }
         ]
     ```
-### User APIs
-- `POST` /signup
+### - `POST` /signup
+
     - Body
         ```javascript
         {
@@ -70,8 +86,9 @@
            "password": "password123"
         }
         ```
-- `Get` /getUsers
-   
+
+### - - `Get` /getUsers
+
     - Response
     ```javascript
         [
@@ -89,7 +106,8 @@
         ]
     ```
 
-- `POST` /login      -> JWT token generation
+### - `POST` /login      -> JWT token generation
+
     - Body
         ```javascript
         {
@@ -98,8 +116,8 @@
         }
         ``` 
 
-### Student Details APIs
-- `POST` /addStudentDetails
+### - `POST` /addStudentDetails
+
     - Body
         ```javascript
            {

@@ -62,6 +62,60 @@
     
 
 ### - `GET` /getStudentDetails
+ - Response
+    
+        [
+           {
+              "ID": 0,
+              "CreatedAt": "2022-03-04T18:08:29.8739406-05:00",
+              "UpdatedAt": "2022-03-04T18:08:29.8739406-05:00",
+              "DeletedAt": null,
+              "personal_details_id": 1,
+              "first_name": "",
+              "last_name": "",
+              "email": "dgjknf",
+              "address_line_1": "",
+              "address_line_2": "",
+              "city": "kjjnkjsef",
+              "state": "kjnjdgf",
+              "zip_code": 0,
+              "country": "kjgbfnl",
+              "institute_name": "",
+              "institute_city": "",
+              "institute_state": "",
+              "degree": "opwk4r",
+              "major": "jnbc",
+              "cgpa": 8.7,
+              "cgpa_scale": 0,
+              "gre": 335,
+              "gre_verbal": 0,
+              "gre_quant": 0,
+              "gre_awm": 0,
+              "toefl": 120,
+              "toefl_read": 0,
+              "toefl_listen": 0,
+              "toefl_speak": 0,
+              "toefl_write": 0,
+              "ielts": 9,
+              "ielts_read": 0,
+              "ielts_listen": 0,
+              "ielts_speak": 0,
+              "ielts_write": 0,
+              "user_id": 0,
+              "User": {
+                    "ID": 0,
+                    "CreatedAt": "0001-01-01T00:00:00Z",
+                    "UpdatedAt": "0001-01-01T00:00:00Z",
+                    "DeletedAt": null,
+                    "user_id": 0,
+                    "first_name": "",
+                    "last_name": "",
+                    "email": "",
+                    "password": ""
+              }
+           }
+        ]
+   
 
 
 
@@ -147,19 +201,134 @@
     
 
 ### - `GET` /getUserPreferences
-
+    - Response Body
+      [
+        {
+           "ID": 0,
+           "CreatedAt": "2022-04-20T16:07:59.774163-04:00",
+           "UpdatedAt": "2022-04-20T16:07:59.774163-04:00",
+           "DeletedAt": null,
+           "user_preference_id": 1,
+           "user_id": 1,
+           "User": {
+              "ID": 0,
+              "CreatedAt": "0001-01-01T00:00:00Z",
+              "UpdatedAt": "0001-01-01T00:00:00Z",
+              "DeletedAt": null,
+              "user_id": 0,
+              "first_name": "",
+              "last_name": "",
+              "email": "",
+              "password": ""
+          },
+          "course_preference": "Computer Science",
+          "country_preference": ""
+        } 
+      ]
 
 
 ### - `POST` /addUserPreference
+    - Request Body
+         {
+          "user_id": 1,
+          "course_preference": "Computer Science",
+          "country": "Germany"
+         }
+
+- Response Body
+      
+       [
+        {
+           "ID": 0,
+           "CreatedAt": "2022-04-20T16:07:59.774163-04:00",
+           "UpdatedAt": "2022-04-20T16:07:59.774163-04:00",
+           "DeletedAt": null,
+           "user_preference_id": 1,
+           "user_id": 1,
+           "User": {
+              "ID": 0,
+              "CreatedAt": "0001-01-01T00:00:00Z",
+              "UpdatedAt": "0001-01-01T00:00:00Z",
+              "DeletedAt": null,
+              "user_id": 0,
+              "first_name": "",
+              "last_name": "",
+              "email": "",
+              "password": ""
+          },
+          "course_preference": "Computer Science",
+          "country_preference": ""
+        } 
+      ]
 
 
 
 ### - `GET` /blogs
 
-
+   - Response
+          
+          [
+            {
+              "ID": 0,
+              "CreatedAt": "0001-01-01T00:00:00Z",
+              "UpdatedAt": "0001-01-01T00:00:00Z",
+              "DeletedAt": null,
+              "blog_id": 1,
+              "blog_head": "How to do Siiiiiuuuuu?",
+              "blog_content": "Run on the field, take one legged hop, arms up while hopping, turn around, throw your arms down, and... 
+               \"SSSIIIIIIIIIUUUUUUUUU\" ",
+              "User": {
+                  "ID": 0,
+                  "CreatedAt": "0001-01-01T00:00:00Z",
+                  "UpdatedAt": "0001-01-01T00:00:00Z",
+                  "DeletedAt": null,
+                  "user_id": 0,
+                  "first_name": "",
+                  "last_name": "",
+                  "email": "",
+                  "password": ""
+                },
+                "user_id": 3
+              }
+           ]
+ 
 
 ### - `POST` /addblogs
 
+    -  Request Body
+          {
+             "user_id": 2,
+             "blog_head": "UF is best school",
+             "blog_content": "UF ranks 5 in public school"
+          }
+
+- Response
+          
+          [
+            {
+              "ID": 0,
+              "CreatedAt": "0001-01-01T00:00:00Z",
+              "UpdatedAt": "0001-01-01T00:00:00Z",
+              "DeletedAt": null,
+              "blog_id": 1,
+              "blog_head": "How to do Siiiiiuuuuu?",
+              "blog_content": "Run on the field, take one legged hop, arms up while hopping, turn around, throw your arms down, and... 
+               \"SSSIIIIIIIIIUUUUUUUUU\" ",
+              "User": {
+                  "ID": 0,
+                  "CreatedAt": "0001-01-01T00:00:00Z",
+                  "UpdatedAt": "0001-01-01T00:00:00Z",
+                  "DeletedAt": null,
+                  "user_id": 0,
+                  "first_name": "",
+                  "last_name": "",
+                  "email": "",
+                  "password": ""
+                },
+                "user_id": 3
+              }
+           ]
+ 
 
 
 ### - `GET` /getTasks

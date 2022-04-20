@@ -1,6 +1,6 @@
 # UniGenie APIs
 
-## User Api's
+## User API List
 - **/signup** - To sign up new user
 - **/login** - For existing user log in
 - **/getUsers** - To get all the registered users in the database
@@ -14,70 +14,18 @@
 - **/addTasks** - To add task in the dashboard
 - **/getUserUniversityApplications** - Get User University Applications logs 
 
-## University Api's
+## University API List
 - **/addUniversity** - (Deprecated) Add new university to the database.
 - **/getUniversities** - Get all univesities from the database.
 - **/getCSUniversityByCountry/{country}** - Get Computer Science universities by country as a parameter.
 - **/getMechUniversityByCountry/{country}** - Get Mechanical universities by country as a parameter.
 - **/getMbaUniversityByCountry/{country}** - Get Mba universities by country as a parameter.
 	
+## API Specifications
 
-### - `POST` /addUniversity
-
-    - Body
-        ```javascript
-        {
-           "name": "University of Florida",
-           "website": "www.ufl.edu",
-           "address": "4000 SW 37th Blvd",
-           "city": "Gainesville",
-           "state": "FL",
-           "zip": 32608,
-           "country": "USA"
-         }
-        ```
- - Response
-    ```javascript
-       {
-          "data": {
-          "ID": 0,
-          "CreatedAt": "2022-03-04T21:31:10.633944-05:00",
-          "UpdatedAt": "2022-03-04T21:31:10.633944-05:00",
-          "DeletedAt": null,
-          "university_id": 2,
-          "name": "University of Florida",
-          "website": "www.ufl.edu",
-          "address": "4000 SW 37th Blvd",
-          "city": "Gainesvile",
-          "state": "FL",
-          "zip": 32608,
-          "country": "USA"
-        }
-      }
-    ```
-
-### - `Get` /getUniversities
-
-   
-    - Response
-    ```javascript
-        [
-           {
-             "ID": 0,
-             "CreatedAt": "2022-03-04T01:47:06Z",
-             "UpdatedAt": "2022-03-04T01:47:06Z",
-             "DeletedAt": null,
-             "user_id": 0,
-             "first_name": "Patrick",
-             "Last Name": "Campbell",
-             "username": "pcambell@ufl.edu",
-             "password": "password123"
-           }
-        ]
-    ```
 ### - `POST` /signup
 
-    - Body
+ - Body
         ```javascript
         {
            "first_name": "Patrick",
@@ -87,9 +35,19 @@
         }
         ```
 
-### - - `Get` /getUsers
+### - `POST` /login
 
-    - Response
+    - Body
+        ```javascript
+        {
+           "email": "pcambell@ufl.edu",
+           "password": "password123"
+        }
+        ``` 
+
+### - `GET` /getUsers
+
+ - Response
     ```javascript
         [
            {
@@ -106,19 +64,13 @@
         ]
     ```
 
-### - `POST` /login      -> JWT token generation
+### - `GET` /getStudentDetails
 
-    - Body
-        ```javascript
-        {
-           "email": "pcambell@ufl.edu",
-           "password": "password123"
-        }
-        ``` 
+
 
 ### - `POST` /addStudentDetails
 
-    - Body
+- Body
         ```javascript
            {
                 "first_name": "Test",
@@ -195,6 +147,89 @@
           }
         }
     ```
+
+### - `GET` /getUserPreferences
+
+
+
+### - `POST` /addUserPreference
+
+
+
+### - `GET` /blogs
+
+
+
+### - `POST` /addblogs
+
+
+
+### - `GET` /getTasks
+
+
+
+### - `POST` /addTasks
+
+
+
+### - `POST` /getUserUniversityApplications
+
+
+
+
+### - `POST` /addUniversity
+
+    - Body
+        ```javascript
+        {
+           "name": "University of Florida",
+           "website": "www.ufl.edu",
+           "address": "4000 SW 37th Blvd",
+           "city": "Gainesville",
+           "state": "FL",
+           "zip": 32608,
+           "country": "USA"
+         }
+        ```
+ - Response
+    ```javascript
+       {
+          "data": {
+          "ID": 0,
+          "CreatedAt": "2022-03-04T21:31:10.633944-05:00",
+          "UpdatedAt": "2022-03-04T21:31:10.633944-05:00",
+          "DeletedAt": null,
+          "university_id": 2,
+          "name": "University of Florida",
+          "website": "www.ufl.edu",
+          "address": "4000 SW 37th Blvd",
+          "city": "Gainesvile",
+          "state": "FL",
+          "zip": 32608,
+          "country": "USA"
+        }
+      }
+    ```
+
+### - `Get` /getUniversities
+
+    - Response
+    ```javascript
+        [
+           {
+             "ID": 0,
+             "CreatedAt": "2022-03-04T01:47:06Z",
+             "UpdatedAt": "2022-03-04T01:47:06Z",
+             "DeletedAt": null,
+             "user_id": 0,
+             "first_name": "Patrick",
+             "Last Name": "Campbell",
+             "username": "pcambell@ufl.edu",
+             "password": "password123"
+           }
+        ]
+    ```
+
 
 
 ## API Postman Collection: 

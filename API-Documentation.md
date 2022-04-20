@@ -14,6 +14,7 @@
 - **/addTasks** - To add task in the dashboard
 - **/getUserUniversityApplications** - Get User University Applications logs 
 
+
 ## University API List
 - **/addUniversity** - (Deprecated) Add new university to the database.
 - **/getUniversities** - Get all univesities from the database.
@@ -25,7 +26,7 @@
 
 ### - `POST` /signup
 
-     - Request Body
+- Request Body
              { 
                "first_name": "Patrick",
                "last_name": "Campbell",
@@ -35,7 +36,7 @@
 
 ### - `POST` /login
 
-    - Request Body
+- Request Body
         {
            "email": "pcambell@ufl.edu",
            "password": "password123"
@@ -44,7 +45,7 @@
 
 ### - `GET` /getUsers
 
- - Response
+- Response Body
     
         [
            {
@@ -62,7 +63,7 @@
     
 
 ### - `GET` /getStudentDetails
- - Response
+ - Response Body
     
         [
            {
@@ -121,7 +122,7 @@
 
 ### - `POST` /addStudentDetails
 
-     - Request Body
+- Request Body
 
            {
                 "first_name": "Test",
@@ -157,7 +158,7 @@
             }
         
 
- - Response
+ - Response Body
     
        {
          "data": {
@@ -201,7 +202,8 @@
     
 
 ### - `GET` /getUserPreferences
-    - Response Body
+- Response Body
+      
       [
         {
            "ID": 0,
@@ -228,8 +230,9 @@
 
 
 ### - `POST` /addUserPreference
-    - Request Body
-         {
+- Request Body
+         
+        {
           "user_id": 1,
           "course_preference": "Computer Science",
           "country": "Germany"
@@ -265,7 +268,7 @@
 
 ### - `GET` /blogs
 
-   - Response
+- Response Body
           
           [
             {
@@ -275,7 +278,7 @@
               "DeletedAt": null,
               "blog_id": 1,
               "blog_head": "How to do Siiiiiuuuuu?",
-              "blog_content": "Run on the field, take one legged hop, arms up while hopping, turn around, throw your arms down, and... 
+              "blog_content": "Run on the field, take one-legged hop, arms up while hopping, turn around, throw your arms down, and... 
                \"SSSIIIIIIIIIUUUUUUUUU\" ",
               "User": {
                   "ID": 0,
@@ -295,14 +298,15 @@
 
 ### - `POST` /addblogs
 
-    -  Request Body
+-  Request Body
+          
           {
              "user_id": 2,
              "blog_head": "UF is best school",
              "blog_content": "UF ranks 5 in public school"
           }
 
-- Response
+- Response Body
           
           [
             {
@@ -333,16 +337,65 @@
 
 ### - `GET` /getTasks
 
+-  Response Body
+          
+           [
+             {
+           "ID": 0,
+           "CreatedAt": "2022-04-19T02:29:48Z",
+           "UpdatedAt": "2022-04-19T02:29:48Z",
+           "DeletedAt": null,
+           "task_id": 0,
+           "task": "Mail Kristina at UF for i20",
+           "user_id": 1,
+           "User": {
+               "ID": 0,
+               "CreatedAt": "0001-01-01T00:00:00Z",
+               "UpdatedAt": "0001-01-01T00:00:00Z",
+               "DeletedAt": null,
+               "user_id": 0,
+               "first_name": "",
+               "last_name": "",
+               "email": "",
+               "password": ""
+              }
+            }
+          ]
 
 
 ### - `POST` /addTasks
 
+-  Request Body
+          
+          {
+              "user_id": 2,
+              "task": "Remind GF to apply to UF"
+          }
 
-
-### - `POST` /getUserUniversityApplications
-
-
-
+-  Response Body
+          
+           [
+             {
+           "ID": 0,
+           "CreatedAt": "2022-04-19T02:29:48Z",
+           "UpdatedAt": "2022-04-19T02:29:48Z",
+           "DeletedAt": null,
+           "task_id": 0,
+           "task": "Mail Kristina at UF for i20",
+           "user_id": 1,
+           "User": {
+               "ID": 0,
+               "CreatedAt": "0001-01-01T00:00:00Z",
+               "UpdatedAt": "0001-01-01T00:00:00Z",
+               "DeletedAt": null,
+               "user_id": 0,
+               "first_name": "",
+               "last_name": "",
+               "email": "",
+               "password": ""
+              }
+            }
+          ]
 
 ### - `POST` /addUniversity
 

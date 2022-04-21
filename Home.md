@@ -43,19 +43,3 @@ Allows users to add and read blog posts to get the latest news about universitie
   <li>SQLite</li>
 </ul>
 
-# Link to ReadMe files for all sprints
-[Sprint 1](https://github.com/Niche-538/UniGenie/blob/main/Sprint1.md)
-
-[Sprint 2](https://github.com/Niche-538/UniGenie/blob/main/Sprint2.md)
-
-[Sprint 3](https://github.com/Niche-538/UniGenie/blob/main/Sprint3.md)
-
-[Sprint 4](https://github.com/Niche-538/UniGenie/blob/main/Sprint4.md)
-
-# Team Members
-<ul>
-  <li>Aakash Naik</li>
-  <li>Anurag Patil</li>
-  <li>Pratik Kamble</li>
-  <li>Kunal Dudhe</li>
-</ul>

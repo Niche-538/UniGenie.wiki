@@ -27,6 +27,7 @@
 ### - `POST` /signup
 
 - Request Body
+             
              { 
                "first_name": "Patrick",
                "last_name": "Campbell",
@@ -37,7 +38,8 @@
 ### - `POST` /login
 
 - Request Body
-        {
+        
+       {
            "email": "pcambell@ufl.edu",
            "password": "password123"
         }
